@@ -176,7 +176,7 @@ export default function BlogApp() {
               <MessageSquare className="w-12 h-12 mx-auto mb-4 text-gray-300" />
               <p className="text-lg text-gray-600">No blog posts yet</p>
               <p className="text-sm">
-                Click "New Post" to create your first blog post!
+                Click &quot;New Post&quot; to create your first blog post!
               </p>
             </div>
           ) : (
